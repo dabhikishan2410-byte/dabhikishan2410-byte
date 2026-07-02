@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi 👋, I'm Kishan Dabhi
 
-<!--
-**dabhikishan2410-byte/dabhikishan2410-byte** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## MERN Stack Developer
 
-Here are some ideas to get you started:
+Passionate Full Stack Developer focused on building modern web applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Tech Stack
+
+- React.js
+- Node.js
+- Express.js
+- MongoDB
+- JavaScript
+- HTML
+- CSS
+- Tailwind CSS
+- Git & GitHub
+
+## 📌 Featured Project
+
+### Textile Inquiry Portal
+
+Features:
+- User Authentication
+- Admin Dashboard
+- Inquiry Management
+- Contact Management
+- Responsive Design
+
+🔗 GitHub:
+https://github.com/dabhikishan2410-byte/textile-inquiry-portal
+
+## 📫 Contact
+
+- Email: dabhikishan2410@gmail.com
+- LinkedIn: https://www.linkedin.com/in/dabhi-kishan-934b48272/
